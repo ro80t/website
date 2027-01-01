@@ -34,6 +34,10 @@ Consumers: profile/portfolio pages, driven by `GITHUB_USERNAME` and `PORTFOLIO_P
 
 `src/pages/og/[...slug].ts` uses `astro-og-canvas`'s `OGImageRoute` to generate one PNG per non-draft article (`og/<id>.png`) plus a `_site` fallback (`og/_site.png`), using the article's `description` or an HTML excerpt (`src/lib/excerpt.ts`) as fallback copy. Branding (gradient, border color, fonts, sizes) lives inline in that file — see `design.md`.
 
+## Feeds
+
+`src/lib/feed.ts`'s `getFeedItems(site)` is the single source for all three feeds: non-draft articles, newest first, with absolute links (stub entries link to their external `url`) and `description` → HTML excerpt → `SITE_DESCRIPTION` as summary. `src/pages/rss.xml.ts` (via `@astrojs/rss`), `atom.xml.ts` and `feed.json.ts` (JSON Feed 1.1, both hand-built) only format it. Feeds carry summaries, not full article bodies. `Layout.astro` advertises all three via `<link rel="alternate">`, and `Footer.astro` links to them.
+
 ## Search
 
 `npm run build` runs `astro build && pagefind --site dist`, indexing the built HTML. `src/components/Search.astro` is the client-side UI against `@pagefind/default-ui`. Elements can opt out of indexing with `data-pagefind-ignore` (used on the heading-anchor icon).

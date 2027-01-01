@@ -31,4 +31,4 @@ Creates a new entry in the `articles` content collection (`src/content/articles/
 
 ## Out of scope
 
-Do not commit, push, or open a pull request for the new article — per this repo's `CLAUDE.md` Git workflow policy, those only happen via the `/commit-push` and `/open-pr` commands, on explicit user request.
+Do not commit, push, or open a pull request for the new article — per the `git-policy` skill, those only happen when the user explicitly invokes `open-pr` or `auto-commit-and-push`.

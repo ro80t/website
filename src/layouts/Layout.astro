@@ -25,6 +25,24 @@ const ogImageUrl = new URL(ogImagePath, site).toString();
     <link rel="icon" type="image/svg+xml" href={`${import.meta.env.BASE_URL}favicon.ico`} />
     <meta name="viewport" content="width=device-width" />
     <meta name="generator" content={Astro.generator} />
+    <link
+      rel="alternate"
+      type="application/rss+xml"
+      title={`${SITE_NAME} (RSS)`}
+      href={`${import.meta.env.BASE_URL}rss.xml`}
+    />
+    <link
+      rel="alternate"
+      type="application/atom+xml"
+      title={`${SITE_NAME} (Atom)`}
+      href={`${import.meta.env.BASE_URL}atom.xml`}
+    />
+    <link
+      rel="alternate"
+      type="application/feed+json"
+      title={`${SITE_NAME} (JSON Feed)`}
+      href={`${import.meta.env.BASE_URL}feed.json`}
+    />
 
     <meta name="keywords" content={(keywords ?? ["プログラミング"]).join(", ")} />
     <meta name="theme-color" content={color ?? "#00fa9a"} />
