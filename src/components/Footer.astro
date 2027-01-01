@@ -8,6 +8,13 @@ import { REPOSITORY, SITE_NAME } from "../consts";
       <p>
         <a href={REPOSITORY.url} target="_blank" rel="noopener noreferrer">{SITE_NAME}</a>
       </p>
+      <p>
+        <a href={`${import.meta.env.BASE_URL}rss.xml`}>RSS</a>
+        /
+        <a href={`${import.meta.env.BASE_URL}atom.xml`}>Atom</a>
+        /
+        <a href={`${import.meta.env.BASE_URL}feed.json`}>JSON Feed</a>
+      </p>
     </div>
   </div>
 </footer>
