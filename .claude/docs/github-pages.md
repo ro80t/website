@@ -4,7 +4,7 @@ The site is served from the `gh-pages` branch with a custom domain, **not** via 
 
 ## Custom domain
 
-`public/CNAME` contains `wktk.moe`, and `astro.config.mjs`'s `site` is `https://wktk.moe` — keep these in sync if the domain ever changes, and remember absolute-URL generation (OG image URLs in `Layout.astro`, RSS in `src/pages/rss.xml.js`, the `@astrojs/sitemap` integration) all depend on `site` being correct.
+`public/CNAME` contains `wktk.moe`, and `astro.config.mjs`'s `site` is `https://wktk.moe` — keep these in sync if the domain ever changes, and remember absolute-URL generation (OG image URLs in `Layout.astro`, the RSS/Atom/JSON feeds in `src/pages/{rss.xml,atom.xml,feed.json}.ts`, the `@astrojs/sitemap` integration) all depend on `site` being correct.
 
 ## Base path / previews
 
