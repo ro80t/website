@@ -1,0 +1,7 @@
+# AI coding agent files (instructions, skills, lockfile managed by the `skills` CLI)
+AGENTS.md
+CLAUDE.md
+.agents/
+.claude/
+.codex/
+skills-lock.json

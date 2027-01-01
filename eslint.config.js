@@ -15,7 +15,8 @@ export default defineConfig([
   ...eslintPluginAstro.configs.recommended,
   prettier,
   {
-    ignores: ["eslint.config.js"]
+    // AI coding agent files (instructions and skills) aren't site code.
+    ignores: ["eslint.config.js", ".agents/", ".claude/", ".codex/"]
   },
   {
     files: ["astro.config.mjs"],
