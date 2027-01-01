@@ -1,17 +1,60 @@
 {
-  "version": 1,
   "skills": {
+    "auto-commit-and-push": {
+      "commit": "563eba97e278166bc12969749e3e2a31799e4c8d",
+      "computedHash": "3dbd1d2c65cb077c244adec6a9df9c6ec6e4938ecd04fb28139111ab997bb726",
+      "skillPath": "skills/auto-commit-and-push/SKILL.md",
+      "source": "ro80t/github-skills",
+      "sourceType": "github"
+    },
+    "fix-coderabbit": {
+      "commit": "563eba97e278166bc12969749e3e2a31799e4c8d",
+      "computedHash": "e4ebcd083e9db6361bfebb24fd8ef25e19715e42242e0f0e8b50613b3453c5f4",
+      "skillPath": "skills/fix-coderabbit/SKILL.md",
+      "source": "ro80t/github-skills",
+      "sourceType": "github"
+    },
+    "git-policy": {
+      "commit": "563eba97e278166bc12969749e3e2a31799e4c8d",
+      "computedHash": "9581f38cfc412bd9a224c5b421dc42edcedc300fb58c28f849f1624494c7340f",
+      "skillPath": "skills/git-policy/SKILL.md",
+      "source": "ro80t/github-skills",
+      "sourceType": "github"
+    },
     "hallmark": {
-      "source": "nutlope/hallmark",
-      "sourceType": "github",
+      "computedHash": "",
       "skillPath": "skills/hallmark/SKILL.md",
-      "computedHash": "6d53b2b609e05849c1dd0fc53e37daa7515089d5880c15e7e885c86e8b814e9c"
+      "source": "nutlope/hallmark",
+      "sourceType": "github"
     },
     "hush": {
-      "source": "ro80t/hush",
-      "sourceType": "github",
+      "commit": "a7abe28a348647b7ffc31a7d5dd5fd90d54bbf87",
+      "computedHash": "a4a338d95ecce95775fa2ce73f622adf3cdc435c7dd10ba346c3b81b9f00abd9",
       "skillPath": "skills/hush/SKILL.md",
-      "computedHash": "3b15c765223a1ff1e98a7a1a0bcd5abdcfb6201523f4e00d707350544e5053fc"
+      "source": "ro80t/hush",
+      "sourceType": "github"
+    },
+    "hush-fix": {
+      "commit": "a7abe28a348647b7ffc31a7d5dd5fd90d54bbf87",
+      "computedHash": "861d72198869e432cc0876a43e0accc3b2735e2ab91c7f7fc86594fa9bd490ec",
+      "skillPath": "skills/hush-fix/SKILL.md",
+      "source": "ro80t/hush",
+      "sourceType": "github"
+    },
+    "hush-review": {
+      "commit": "a7abe28a348647b7ffc31a7d5dd5fd90d54bbf87",
+      "computedHash": "55faabbd5726b6e6b3968bb798e20fe88dcb26c362c42bb0ab412165b759b75f",
+      "skillPath": "skills/hush-review/SKILL.md",
+      "source": "ro80t/hush",
+      "sourceType": "github"
+    },
+    "open-pr": {
+      "commit": "563eba97e278166bc12969749e3e2a31799e4c8d",
+      "computedHash": "fe1f9abb48ed30786a5e577a36ae1a7cf7e0ded60082ad632c4adfac0b11e246",
+      "skillPath": "skills/open-pr/SKILL.md",
+      "source": "ro80t/github-skills",
+      "sourceType": "github"
     }
-  }
+  },
+  "version": 2
 }
